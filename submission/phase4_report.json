@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-142795087360.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/project-d0217019-d375-4dec-818-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-18dceb",
+    "chat_replies": 3,
+    "instance": "b6b5e236",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be then, tale come aborthy.\n\nLEONTES:\nI have does grace that all cromptetinges,",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "2188669c",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
